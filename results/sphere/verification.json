@@ -1,0 +1,36 @@
+{
+  "runs_audited": 85,
+  "experiments": [
+    {
+      "experiment": "pilot_v1",
+      "runs": 15,
+      "indices_disjoint_complete": true,
+      "snapshots_hash_verified": true,
+      "test_evaluated": false
+    },
+    {
+      "experiment": "earthquake_development_v2",
+      "runs": 35,
+      "indices_disjoint_complete": true,
+      "snapshots_hash_verified": true,
+      "test_evaluated": false
+    },
+    {
+      "experiment": "fire_development_v2",
+      "runs": 35,
+      "indices_disjoint_complete": true,
+      "snapshots_hash_verified": true,
+      "test_evaluated": false
+    }
+  ],
+  "identical_distribution_metric_check": {
+    "chordal_mmd2_v": 0.0,
+    "geo_w2_sq_256": 1.176836406102666e-16,
+    "ot_count": 100,
+    "unit_validity": 1.0,
+    "finite_validity": 1.0
+  },
+  "new_numerical_checks_passed": 10,
+  "existing_reference_checks_passed": 3,
+  "scope": "development artifacts only; no test superiority or novelty priority established"
+}

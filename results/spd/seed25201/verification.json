@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "step": 4000,
+  "end_lr": 0.0001,
+  "core_seconds": 31.1406590018305,
+  "checked_generated": 2048,
+  "all_spd": true
+}

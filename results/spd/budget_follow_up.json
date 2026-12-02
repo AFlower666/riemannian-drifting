@@ -1,0 +1,58 @@
+{
+  "candidate": {
+    "kind": "time",
+    "budget": 60.0,
+    "end_lr": 1e-05
+  },
+  "quality_option_supported": false,
+  "default_upgrade": false,
+  "guards": {
+    "width": true,
+    "logdet": true,
+    "c2st": true,
+    "all_spd": true
+  },
+  "positive_reference_means": false,
+  "metric_relative_improvements": {
+    "energy_u": -0.5130662123851344,
+    "mmd_u": -0.28828581794161284
+  },
+  "time_ratio": 1.8686840664676414,
+  "paired_t": {
+    "energy_u": {
+      "n": 5,
+      "mean_difference": 8.028698910687027e-05,
+      "sd": 0.0002087448399047247,
+      "upper_one_sided95": 0.000279302412873521,
+      "lower_two_sided95": -0.00017890396341363482,
+      "upper_two_sided95": 0.0003394779416273754
+    },
+    "mmd_u": {
+      "n": 5,
+      "mean_difference": 3.6466848354788086e-06,
+      "sd": 5.3292927955340157e-05,
+      "upper_one_sided95": 5.4455675590117107e-05,
+      "lower_two_sided95": -6.2525225165534e-05,
+      "upper_two_sided95": 6.981859483649163e-05
+    }
+  },
+  "cost_metric_product_paired_t": {
+    "energy_u": {
+      "n": 5,
+      "mean_difference": 0.00030498810616167853,
+      "sd": 0.016597758833657033,
+      "upper_one_sided95": 0.016129139780351926,
+      "lower_two_sided95": -0.020303851488458757,
+      "upper_two_sided95": 0.020913827700782116
+    },
+    "mmd_u": {
+      "n": 5,
+      "mean_difference": -0.00015411851911747523,
+      "sd": 0.0035374700491030775,
+      "upper_one_sided95": 0.003218473115748366,
+      "lower_two_sided95": -0.004546467723812868,
+      "upper_two_sided95": 0.004238230685577917
+    }
+  },
+  "protocol_sha256": "e2811774963ae7cfad2270545444149e3588d92bdc048eac602402f1cd48889e"
+}

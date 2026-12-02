@@ -1,0 +1,36 @@
+{
+    "dataset_name": "Synthetic Sphere Dataset (Uniform + vMF)",
+    "num_samples": 3000,
+    "sphere_dim": 3,
+    "random_seed": 42,
+    "output_uniform": "../data/sphere_uniform.npy",
+    "vmf_centers": [
+        [
+            1.0,
+            0.0,
+            0.0
+        ],
+        [
+            0.0,
+            1.0,
+            0.0
+        ],
+        [
+            0.0,
+            0.0,
+            -1.0
+        ]
+    ],
+    "vmf_kappas": [
+        15.0,
+        15.0,
+        15.0
+    ],
+    "mixture_weights": [
+        0.3,
+        0.4,
+        0.3
+    ],
+    "output_vmf": "../data/sphere_vmf.npy",
+    "output_vmf_labels": "../data/sphere_vmf_labels.npy"
+}

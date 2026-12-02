@@ -1,0 +1,20 @@
+{
+  "dimension": 8,
+  "shape": [
+    15000,
+    8,
+    8
+  ],
+  "origin": "pinned official train_data.csv, not regenerated",
+  "spd_validity": true,
+  "smallest_eigenvalue": 2.7703480095890576e-09,
+  "center_condition": 559015381.252375,
+  "logdet_variance": 1.4387103759222333,
+  "fitting": {
+    "iterations": 7,
+    "last_tangent_norm": 1.744703590037751e-09
+  },
+  "bandwidth_sq": 5.2055066246116475,
+  "data_sha256": "094aff694b069db0db7d9bb0848dc72889193d7654b41d4349d8305b59dde876",
+  "split": "12000 train /1000 val /2000 held-out; seed7031 permutation"
+}

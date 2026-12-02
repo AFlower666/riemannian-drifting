@@ -1,0 +1,43 @@
+{
+  "selected": {
+    "kind": "steps",
+    "budget": 4000,
+    "end_lr": 3e-05
+  },
+  "adopted": {
+    "kind": "steps",
+    "budget": 4000,
+    "end_lr": 0.0001
+  },
+  "changed": false,
+  "route": "same_work_quality",
+  "paired_t": {
+    "energy_u": {
+      "n": 5,
+      "mean_difference": 3.0652511640028024e-08,
+      "sd": 2.268483219897512e-05,
+      "upper_one_sided95": 2.165816433523751e-05,
+      "lower_two_sided95": -2.8136286935120906e-05,
+      "upper_two_sided95": 2.8197591958400962e-05
+    },
+    "mmd_u": {
+      "n": 5,
+      "mean_difference": -1.582593611493266e-06,
+      "sd": 5.165535710003634e-06,
+      "upper_one_sided95": 3.3421809543228264e-06,
+      "lower_two_sided95": -7.996453334040697e-06,
+      "upper_two_sided95": 4.8312661110541654e-06
+    }
+  },
+  "gates": {
+    "width": true,
+    "logdet": true,
+    "c2st": true,
+    "all_valid": true,
+    "energy": false,
+    "mmd": false,
+    "time": true,
+    "practical": false
+  },
+  "selected_time_ratio": 1.0031594464812077
+}

@@ -1,0 +1,23 @@
+{
+    "dataset_name": "Synthetic SPD Mixture Dataset",
+
+    "num_samples": 3000,
+
+    "matrix_dimension": 3,
+
+    "num_clusters": 3,
+
+    "mixture_weights": [
+        0.3,
+        0.4,
+        0.3
+    ],
+
+    "noise_scale": 0.2,
+
+    "random_seed": 42,
+
+    "output_data": "../data/synthetic_spd_mixture.npy",
+
+    "output_labels": "../data/spd_labels.npy"
+}

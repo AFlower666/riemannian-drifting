@@ -1,0 +1,568 @@
+{
+  "methods": {
+    "native_airm": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.2970710107229126,
+          "sd": 0.0003089444349362764
+        },
+        "coordinate_coverage": {
+          "mean": 0.8669621212121211,
+          "sd": 0.0022455572912329627
+        },
+        "interval_score": {
+          "mean": 0.23714192531668365,
+          "sd": 0.0012029550977472065
+        },
+        "interval_width": {
+          "mean": 0.15513320501564415,
+          "sd": 0.0022080816727816826
+        },
+        "mean_le_sq": {
+          "mean": 0.2184316606089393,
+          "sd": 0.0005495315998290884
+        },
+        "logdet_coverage": {
+          "mean": 0.8554166666666667,
+          "sd": 0.004732423621500254
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.19462702367772558,
+          "sd": 0.010741005112117724
+        }
+      },
+      "seed_energies": {
+        "11": 0.29694327132086573,
+        "10": 0.29684642133194616,
+        "12": 0.2974233395159259
+      }
+    },
+    "native_le": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.2970889685512466,
+          "sd": 0.00021134308252652236
+        },
+        "coordinate_coverage": {
+          "mean": 0.8701136363636364,
+          "sd": 0.0058642089220109096
+        },
+        "interval_score": {
+          "mean": 0.23673298948864546,
+          "sd": 0.0013072254261128997
+        },
+        "interval_width": {
+          "mean": 0.15723810539853422,
+          "sd": 0.002468025163593434
+        },
+        "mean_le_sq": {
+          "mean": 0.21851609060921148,
+          "sd": 0.0003177224483430722
+        },
+        "logdet_coverage": {
+          "mean": 0.8583333333333334,
+          "sd": 0.0007216878364870169
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.2006716079641381,
+          "sd": 0.008490856048867932
+        }
+      },
+      "seed_energies": {
+        "11": 0.2968855348181581,
+        "10": 0.29707395095110234,
+        "12": 0.29730741988447945
+      }
+    },
+    "native_frobenius": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.2971515211513156,
+          "sd": 7.140243314383004e-05
+        },
+        "coordinate_coverage": {
+          "mean": 0.8735984848484848,
+          "sd": 0.0075400560278807765
+        },
+        "interval_score": {
+          "mean": 0.23648247984887583,
+          "sd": 0.0013564211760872667
+        },
+        "interval_width": {
+          "mean": 0.15971795246228915,
+          "sd": 0.0015947092221899396
+        },
+        "mean_le_sq": {
+          "mean": 0.21867711051379113,
+          "sd": 7.81958534254293e-05
+        },
+        "logdet_coverage": {
+          "mean": 0.8525,
+          "sd": 0.007806247497998
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.208876001385472,
+          "sd": 0.004271717994021411
+        }
+      },
+      "seed_energies": {
+        "10": 0.2971554505854223,
+        "11": 0.2970782351392687,
+        "12": 0.2972208777292558
+      }
+    },
+    "frozen_scale_gaussian": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.2978293177683132,
+          "sd": 0.0002481810409395508
+        },
+        "coordinate_coverage": {
+          "mean": 0.8839242424242424,
+          "sd": 0.0055287253872582705
+        },
+        "interval_score": {
+          "mean": 0.2349961072094031,
+          "sd": 0.0009555576965897723
+        },
+        "interval_width": {
+          "mean": 0.16662273408666065,
+          "sd": 0.0010389872706474852
+        },
+        "mean_le_sq": {
+          "mean": 0.2196005763870135,
+          "sd": 0.0005647699781549629
+        },
+        "logdet_coverage": {
+          "mean": 0.88,
+          "sd": 0.008196798155377496
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.22845275497533857,
+          "sd": 0.0018401530982869413
+        }
+      },
+      "seed_energies": {
+        "10": 0.2978193818688376,
+        "12": 0.29808231754566195,
+        "11": 0.29758625389043997
+      }
+    },
+    "local_empirical": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.2989379326855158,
+          "sd": 0.0006656567388565907
+        },
+        "coordinate_coverage": {
+          "mean": 0.8873939393939393,
+          "sd": 0.0007874051606717266
+        },
+        "interval_score": {
+          "mean": 0.2305802893483436,
+          "sd": 0.0012860473971982853
+        },
+        "interval_width": {
+          "mean": 0.16788468760924935,
+          "sd": 0.00023878090594325733
+        },
+        "mean_le_sq": {
+          "mean": 0.22118435673285577,
+          "sd": 0.0015597383519386726
+        },
+        "logdet_coverage": {
+          "mean": 0.8875,
+          "sd": 0.008750000000000044
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.23340792742437433,
+          "sd": 0.0010244899268503855
+        }
+      },
+      "seed_energies": {
+        "12": 0.29945442623811025,
+        "10": 0.298186710553261,
+        "11": 0.29917266126517605
+      }
+    },
+    "log_v_ddpm": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.298251200488202,
+          "sd": 0.0003341634345312613
+        },
+        "coordinate_coverage": {
+          "mean": 0.891969696969697,
+          "sd": 0.0016633403445861995
+        },
+        "interval_score": {
+          "mean": 0.22878819083315952,
+          "sd": 0.0009702030610453465
+        },
+        "interval_width": {
+          "mean": 0.1644317224542923,
+          "sd": 0.0008464525504120433
+        },
+        "mean_le_sq": {
+          "mean": 0.21981955284961702,
+          "sd": 0.0006964818825630055
+        },
+        "logdet_coverage": {
+          "mean": 0.8895833333333333,
+          "sd": 0.009547032697824693
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.21649189273518113,
+          "sd": 0.0029995725502374886
+        }
+      },
+      "seed_energies": {
+        "10": 0.2978677139260537,
+        "12": 0.29840594723610714,
+        "11": 0.298479940302445
+      }
+    },
+    "scale_log_v_ddpm": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.2986495859279417,
+          "sd": 0.00020903148455278436
+        },
+        "coordinate_coverage": {
+          "mean": 0.8996590909090909,
+          "sd": 0.004105340706208128
+        },
+        "interval_score": {
+          "mean": 0.22887752042148798,
+          "sd": 0.001644365981505044
+        },
+        "interval_width": {
+          "mean": 0.17148553979275136,
+          "sd": 0.00279819239310891
+        },
+        "mean_le_sq": {
+          "mean": 0.22100029013334963,
+          "sd": 0.00029635804464460077
+        },
+        "logdet_coverage": {
+          "mean": 0.9,
+          "sd": 0.011924240017711793
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.24236855818716452,
+          "sd": 0.00815322882767066
+        }
+      },
+      "seed_energies": {
+        "10": 0.29841360625038954,
+        "11": 0.29872365133876344,
+        "12": 0.2988115001946722
+      }
+    },
+    "raw_v_ddpm_projected": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.31464242799196473,
+          "sd": 0.0009216018097990798
+        },
+        "coordinate_coverage": {
+          "mean": 0.7217651515151515,
+          "sd": 0.004173493030680057
+        },
+        "interval_score": {
+          "mean": 0.3212316031239912,
+          "sd": 0.0015085913169117875
+        },
+        "interval_width": {
+          "mean": 0.12459549266283557,
+          "sd": 0.004206845374221879
+        },
+        "mean_le_sq": {
+          "mean": 0.2733557843593346,
+          "sd": 0.006952301036784922
+        },
+        "logdet_coverage": {
+          "mean": 0.7395833333333334,
+          "sd": 0.010777097630314625
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.6228977939789992,
+          "sd": 0.05727699624292926
+        }
+      },
+      "seed_energies": {
+        "10": 0.31401370948226875,
+        "11": 0.3142132250957459,
+        "12": 0.3157003493978796
+      }
+    },
+    "raw_v_ddpm_calibrated": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.30639802567316204,
+          "sd": 0.0008511280992400614
+        },
+        "coordinate_coverage": {
+          "mean": 0.8624621212121212,
+          "sd": 0.0027762024918009396
+        },
+        "interval_score": {
+          "mean": 0.2609222909226761,
+          "sd": 0.000424044805747268
+        },
+        "interval_width": {
+          "mean": 0.16412986242383798,
+          "sd": 0.0022039755390729963
+        },
+        "mean_le_sq": {
+          "mean": 0.2284383682465471,
+          "sd": 0.0024525752207939975
+        },
+        "logdet_coverage": {
+          "mean": 0.8683333333333333,
+          "sd": 0.013365845776954568
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.22514326063780032,
+          "sd": 0.006034167729488559
+        }
+      },
+      "seed_energies": {
+        "10": 0.306039293251098,
+        "11": 0.3057849890016046,
+        "12": 0.3073697947667835
+      }
+    },
+    "source_iid": {
+      "count": 3,
+      "failures": [],
+      "complete": true,
+      "metrics": {
+        "energy": {
+          "mean": 0.5635144857318415,
+          "sd": 0.033646046056443314
+        },
+        "coordinate_coverage": {
+          "mean": 0.19716666666666668,
+          "sd": 0.011318782690634023
+        },
+        "interval_score": {
+          "mean": 0.9669764841449361,
+          "sd": 0.06523894837288897
+        },
+        "interval_width": {
+          "mean": 0.02461208610839972,
+          "sd": 0.001983679602357165
+        },
+        "mean_le_sq": {
+          "mean": 0.42359937208360576,
+          "sd": 0.04592819799279073
+        },
+        "logdet_coverage": {
+          "mean": 0.06416666666666666,
+          "sd": 0.014049762750072803
+        },
+        "draws": {
+          "mean": 64,
+          "sd": 0.0
+        },
+        "count": {
+          "mean": 800,
+          "sd": 0.0
+        },
+        "conditional_diversity_sq": {
+          "mean": 0.0033900759476854746,
+          "sd": 0.0005501655764834233
+        }
+      },
+      "seed_energies": {
+        "11": 0.6023428028502746,
+        "12": 0.5452526107944368,
+        "10": 0.5429480435508129
+      }
+    }
+  },
+  "paired_airm_minus_other": {
+    "native_airm": {
+      "mean_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "native_le": {
+      "mean_difference": -1.7957828334082028e-05,
+      "ci95": [
+        -0.00014859389782314765,
+        0.00011436157017974897
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "native_frobenius": {
+      "mean_difference": -8.051042840305184e-05,
+      "ci95": [
+        -0.0004566163277036609,
+        0.0003093536826752018
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "frozen_scale_gaussian": {
+      "mean_difference": -0.0007583070454006187,
+      "ci95": [
+        -0.0013929923479601895,
+        -0.00014936810603058788
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "local_empirical": {
+      "mean_difference": -0.001866921962603203,
+      "ci95": [
+        -0.0030854953782232025,
+        -0.0007046540667424215
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "log_v_ddpm": {
+      "mean_difference": -0.0011801897652893845,
+      "ci95": [
+        -0.0019673670153762387,
+        -0.0004307823411607248
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "scale_log_v_ddpm": {
+      "mean_difference": -0.0015785752050291569,
+      "ci95": [
+        -0.002309600796093702,
+        -0.0008344032238712891
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "raw_v_ddpm_projected": {
+      "mean_difference": -0.017571417269052193,
+      "ci95": [
+        -0.019807035372704264,
+        -0.015465165074401916
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "raw_v_ddpm_calibrated": {
+      "mean_difference": -0.009327014950249499,
+      "ci95": [
+        -0.010897824390787967,
+        -0.007815347789559253
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    },
+    "source_iid": {
+      "mean_difference": -0.2664434750089289,
+      "ci95": [
+        -0.27894726250550345,
+        -0.2544016158611641
+      ],
+      "interpretation": "paired condition-level bootstrap; fixed split; no multiple-comparison correction"
+    }
+  },
+  "sources_match": true,
+  "interpretation": "development comparison only; paired condition bootstrap does not replace independent dataset/training replication or multiple-comparison control"
+}
